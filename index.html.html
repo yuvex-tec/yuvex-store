@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YUVEX — Premium Renewed Technology</title>
+<style>
+:root{--bg:#08090b;--panel:#111317;--panel2:#17191e;--line:#292b31;--silver:#d9dce1;--muted:#92969e;--accent:#e9edf2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#f6f7f8;font-family:Inter,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1200px;margin:auto;padding:0 28px}
+.top{border-bottom:1px solid var(--line);background:#08090b;position:sticky;top:0;z-index:5}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:13px;letter-spacing:5px;font-size:22px;font-weight:500}
+.ring{width:32px;height:32px;border:2px solid #c6c9ce;border-radius:50%;box-shadow:inset 0 0 5px #777}
+.links{display:flex;gap:28px;color:#b8bbc2;font-size:13px}.links a:hover{color:#fff}
+.navright{display:flex;gap:18px;color:#d7d9dd;font-size:13px}
+.hero{padding:78px 0 58px;display:grid;grid-template-columns:1.05fr .95fr;gap:35px;align-items:center}
+.eyebrow{color:#aeb2ba;text-transform:uppercase;letter-spacing:3px;font-size:11px}
+h1{font-size:clamp(38px,5vw,64px);line-height:1.02;letter-spacing:-2px;margin:20px 0 18px;font-weight:500}
+h1 span{color:#aeb3bb}.hero p{color:var(--muted);line-height:1.75;max-width:470px}
+.btn{display:inline-block;margin-top:20px;border:1px solid #d4d6db;background:#e9ebef;color:#101114;padding:14px 22px;font-size:13px;letter-spacing:.4px;font-weight:600}
+.btn.secondary{background:transparent;color:#e8eaee;border-color:#393c43;margin-left:10px}
+.hero-art{height:350px;border:1px solid var(--line);background:radial-gradient(ellipse at 50% 40%,#24262b 0%,#111216 50%,#090a0c 80%);border-radius:14px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.hero-art:before{content:"";position:absolute;width:260px;height:260px;border:1px solid #858991;border-radius:50%;box-shadow:0 0 28px #ffffff0a,inset 0 0 25px #ffffff08}
+.hero-art:after{content:"YUVEX";position:absolute;bottom:28px;letter-spacing:10px;font-size:15px;color:#cfd2d7}
+.phone{position:relative;width:150px;height:280px;border-radius:28px;background:linear-gradient(130deg,#41444b,#121316 40%,#2a2c32);border:2px solid #777b83;box-shadow:0 24px 45px #000;transform:rotate(-8deg);z-index:1}
+.phone:before{content:"";position:absolute;inset:6px;border-radius:23px;background:linear-gradient(145deg,#22252b,#07080a)}
+.camera{position:absolute;top:17px;left:16px;width:67px;height:67px;background:#111318;border:1px solid #4b4f56;border-radius:17px;z-index:2}
+.lens{width:22px;height:22px;border-radius:50%;border:3px solid #4d525b;background:radial-gradient(circle,#182331 30%,#060708 70%);position:absolute}
+.lens.one{top:10px;left:10px}.lens.two{top:10px;right:10px}.lens.three{bottom:10px;left:10px}
+.flash{position:absolute;bottom:12px;right:10px;width:8px;height:8px;border-radius:50%;background:#b6bbc2}
+.section{padding:24px 0 60px}.sectionhead{display:flex;justify-content:space-between;align-items:end;margin-bottom:22px}
+.section h2{font-size:25px;font-weight:500;margin:8px 0}.small{color:var(--muted);font-size:12px}
+.categories{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 25px}
+.chip{padding:10px 16px;border:1px solid var(--line);border-radius:999px;color:#aeb2ba;font-size:12px;cursor:pointer;background:transparent}
+.chip.active,.chip:hover{background:#e6e8ec;color:#0a0b0d;border-color:#e6e8ec}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{border:1px solid var(--line);border-radius:12px;background:var(--panel);overflow:hidden;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:#52565e}
+.productvisual{height:220px;background:radial-gradient(ellipse at 50% 45%,#2a2c31,#121317 70%);display:flex;align-items:center;justify-content:center;position:relative}
+.mockphone{width:106px;height:182px;border-radius:22px;background:linear-gradient(145deg,#555a63,#17191d 35%,#383c43);border:2px solid #777b82;position:relative;box-shadow:0 18px 22px #0008}
+.mockphone:before{content:"";position:absolute;inset:4px;border-radius:18px;background:linear-gradient(150deg,#20242a,#090a0c)}
+.cam{position:absolute;top:10px;left:10px;width:46px;height:46px;background:#14161a;border:1px solid #444950;border-radius:12px;z-index:1}
+.cam:before,.cam:after{content:"";position:absolute;width:13px;height:13px;border-radius:50%;background:#07090b;border:2px solid #59616c;top:7px;left:7px;box-shadow:17px 0 0 -1px #08090b,17px 0 0 1px #59616c}
+.cam:after{top:23px;left:7px}
+.pill{position:absolute;top:13px;right:13px;border:1px solid #42454b;color:#b9bdc4;font-size:10px;padding:6px 8px;border-radius:100px}
+.info{padding:17px}.info h3{margin:0 0 8px;font-size:16px;font-weight:500}.details{color:#9da1a9;font-size:12px;display:flex;gap:9px;flex-wrap:wrap}.price{font-size:19px;margin:15px 0 0;font-weight:600}.add{width:100%;padding:12px;border:1px solid #454950;background:transparent;color:#eceef2;cursor:pointer;margin-top:13px}.add:hover{background:#eceef2;color:#0a0b0d}
+.trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:25px 0;margin:15px 0 45px}
+.trust h3{font-size:13px;font-weight:500;margin:0 0 7px}.trust p{font-size:12px;color:var(--muted);margin:0;line-height:1.5}
+footer{border-top:1px solid var(--line);padding:35px 0;color:#8f939a;font-size:12px}
+.footbrand{letter-spacing:5px;color:#d9dce1;font-size:18px;margin-bottom:10px}
+@media(max-width:750px){.links{display:none}.hero{grid-template-columns:1fr;padding:45px 0}.hero-art{height:300px}.grid{grid-template-columns:1fr 1fr}.productvisual{height:190px}.trust{grid-template-columns:1fr}.wrap{padding:0 17px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.navright{gap:8px}.hero h1{letter-spacing:-1px}.btn.secondary{margin-left:0;margin-top:10px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+  <div class="brand"><span class="ring"></span>YUVEX</div>
+  <nav class="links"><a href="#products">Telefonlar</a><a href="#about">Güven</a><a href="#contact">İletişim</a></nav>
+  <div class="navright"><span>⌕ Ara</span><span id="cart">Sepet (0)</span></div>
+</div></header>
+<main class="wrap">
+<section class="hero">
+  <div><div class="eyebrow">Premium ikinci el teknoloji</div><h1>Teknolojiye<br><span>yeni bir hayat.</span></h1>
+  <p>Özenle seçilmiş, kontrol edilmiş ikinci el telefonlar. Daha akıllı bir alışveriş, daha iyi bir teknoloji deneyimi.</p>
+  <a class="btn" href="#products">Telefonları keşfet</a><a class="btn secondary" href="#about">YUVEX'i tanı</a></div>
+  <div class="hero-art"><div class="phone"><div class="camera"><i class="lens one"></i><i class="lens two"></i><i class="lens three"></i><i class="flash"></i></div></div></div>
+</section>
+<section class="section" id="products"><div class="sectionhead"><div><div class="eyebrow">Seçili cihazlar</div><h2>Öne çıkan telefonlar</h2></div><span class="small">Örnek ürün vitrini</span></div>
+<div class="categories"><button class="chip active" data-filter="all">Tümü</button><button class="chip" data-filter="Apple">Apple</button><button class="chip" data-filter="Samsung">Samsung</button></div>
+<div class="grid" id="grid">
+<article class="card" data-brand="Apple"><div class="productvisual"><div class="mockphone"><div class="cam"></div></div><span class="pill">Çok iyi</span></div><div class="info"><h3>iPhone 13 · 128 GB</h3><div class="details"><span>Midnight</span><span>•</span><span>Pil %88</span></div><div class="price">₺—</div><button class="add">Sepete ekle</button></div></article>
+<article class="card" data-brand="Apple"><div class="productvisual"><div class="mockphone"><div class="cam"></div></div><span class="pill">A kalite</span></div><div class="info"><h3>iPhone 14 · 128 GB</h3><div class="details"><span>Starlight</span><span>•</span><span>Pil %92</span></div><div class="price">₺—</div><button class="add">Sepete ekle</button></div></article>
+<article class="card" data-brand="Samsung"><div class="productvisual"><div class="mockphone"><div class="cam"></div></div><span class="pill">Çok iyi</span></div><div class="info"><h3>Galaxy S23 · 128 GB</h3><div class="details"><span>Phantom Black</span><span>•</span><span>Kontrollü</span></div><div class="price">₺—</div><button class="add">Sepete ekle</button></div></article>
+</div></section>
+<section class="trust" id="about"><div><h3>Kontrol edilmiş cihazlar</h3><p>Her cihaz için test ve kondisyon bilgisini açıkça paylaşmayı hedefliyoruz.</p></div><div><h3>Şeffaf kondisyon</h3><p>Kozmetik durum, pil sağlığı ve cihaz bilgileri ürün bazında belirtilecek.</p></div><div><h3>Satış sonrası destek</h3><p>İletişim ve destek sürecini kolayca erişilebilir tutacağız.</p></div></section>
+</main>
+<footer id="contact"><div class="wrap"><div class="footbrand">YUVEX</div><div>TECHNOLOGY. REIMAGINED.</div><p>© YUVEX — Premium ikinci el teknoloji</p><p class="small">Bu demo taslağında ürünler, fiyatlar ve sipariş işlevleri örnektir; gerçek satış için stok, ödeme, iletişim ve yasal bilgiler bağlanmalıdır.</p></div></footer>
+<script>
+let cart=0;document.querySelectorAll('.add').forEach(b=>b.addEventListener('click',()=>{cart++;document.getElementById('cart').textContent=`Sepet (${cart})`;b.textContent='Eklendi ✓';setTimeout(()=>b.textContent='Sepete ekle',1100)}));
+document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click',()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('active'));c.classList.add('active');document.querySelectorAll('.card').forEach(p=>p.style.display=(c.dataset.filter==='all'||p.dataset.brand===c.dataset.filter)?'':'none')}));
+</script>
+</body>
+</html>
